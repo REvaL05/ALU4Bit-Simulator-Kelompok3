@@ -1,0 +1,19 @@
+﻿test_id,workload,description,operation,A,B,expected_Y,expected_C
+T01,WL-1 Aritmetika,Penjumlahan normal,ADD,3,2,5,0
+T02,WL-1 Aritmetika,Penjumlahan menghasilkan carry,ADD,15,1,0,1
+T03,WL-1 Aritmetika,Pengurangan tanpa borrow,SUB,7,3,4,1
+T04,WL-1 Aritmetika,Pengurangan menghasilkan borrow,SUB,3,5,14,0
+T05,WL-1 Aritmetika,Pengurangan operand sama,SUB,9,9,0,1
+T06,WL-1 Aritmetika,Penjumlahan dua operand nol,ADD,0,0,0,0
+T07,WL-2 Logika,AND kombinasi bit,AND,12,10,8,0
+T08,WL-2 Logika,AND semua bit satu,AND,15,15,15,0
+T09,WL-2 Logika,AND dengan operand nol,AND,0,15,0,0
+T10,WL-2 Logika,OR kombinasi bit,OR,12,10,14,0
+T11,WL-2 Logika,OR dua operand nol,OR,0,0,0,0
+T12,WL-2 Logika,OR bit tidak saling tumpang tindih,OR,1,8,9,0
+T13,WL-3 Campuran & Batas,ADD batas 8+8,ADD,8,8,0,1
+T14,WL-3 Campuran & Batas,SUB batas 0-1,SUB,0,1,15,0
+T15,WL-3 Campuran & Batas,AND nilai campuran,AND,5,3,1,0
+T16,WL-3 Campuran & Batas,OR nilai campuran,OR,1,8,9,0
+T17,WL-3 Campuran & Batas,ADD mendekati maksimum,ADD,14,2,0,1
+T18,WL-3 Campuran & Batas,SUB nilai maksimum dikurangi nol,SUB,15,0,15,1

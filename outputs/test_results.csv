@@ -1,0 +1,37 @@
+﻿test_id,workload,description,architecture,operation,A,B,expected_Y,actual_Y,expected_C,actual_C,status
+T01,WL-1 Aritmetika,Penjumlahan normal,baseline,ADD,3,2,5,5,0,0,PASS
+T01,WL-1 Aritmetika,Penjumlahan normal,proposed,ADD,3,2,5,5,0,0,PASS
+T02,WL-1 Aritmetika,Penjumlahan menghasilkan carry,baseline,ADD,15,1,0,0,1,1,PASS
+T02,WL-1 Aritmetika,Penjumlahan menghasilkan carry,proposed,ADD,15,1,0,0,1,1,PASS
+T03,WL-1 Aritmetika,Pengurangan tanpa borrow,baseline,SUB,7,3,4,4,1,1,PASS
+T03,WL-1 Aritmetika,Pengurangan tanpa borrow,proposed,SUB,7,3,4,4,1,1,PASS
+T04,WL-1 Aritmetika,Pengurangan menghasilkan borrow,baseline,SUB,3,5,14,14,0,0,PASS
+T04,WL-1 Aritmetika,Pengurangan menghasilkan borrow,proposed,SUB,3,5,14,14,0,0,PASS
+T05,WL-1 Aritmetika,Pengurangan operand sama,baseline,SUB,9,9,0,0,1,1,PASS
+T05,WL-1 Aritmetika,Pengurangan operand sama,proposed,SUB,9,9,0,0,1,1,PASS
+T06,WL-1 Aritmetika,Penjumlahan dua operand nol,baseline,ADD,0,0,0,0,0,0,PASS
+T06,WL-1 Aritmetika,Penjumlahan dua operand nol,proposed,ADD,0,0,0,0,0,0,PASS
+T07,WL-2 Logika,AND kombinasi bit,baseline,AND,12,10,8,8,0,0,PASS
+T07,WL-2 Logika,AND kombinasi bit,proposed,AND,12,10,8,8,0,0,PASS
+T08,WL-2 Logika,AND semua bit satu,baseline,AND,15,15,15,15,0,0,PASS
+T08,WL-2 Logika,AND semua bit satu,proposed,AND,15,15,15,15,0,0,PASS
+T09,WL-2 Logika,AND dengan operand nol,baseline,AND,0,15,0,0,0,0,PASS
+T09,WL-2 Logika,AND dengan operand nol,proposed,AND,0,15,0,0,0,0,PASS
+T10,WL-2 Logika,OR kombinasi bit,baseline,OR,12,10,14,14,0,0,PASS
+T10,WL-2 Logika,OR kombinasi bit,proposed,OR,12,10,14,14,0,0,PASS
+T11,WL-2 Logika,OR dua operand nol,baseline,OR,0,0,0,0,0,0,PASS
+T11,WL-2 Logika,OR dua operand nol,proposed,OR,0,0,0,0,0,0,PASS
+T12,WL-2 Logika,OR bit tidak saling tumpang tindih,baseline,OR,1,8,9,9,0,0,PASS
+T12,WL-2 Logika,OR bit tidak saling tumpang tindih,proposed,OR,1,8,9,9,0,0,PASS
+T13,WL-3 Campuran & Batas,ADD batas 8+8,baseline,ADD,8,8,0,0,1,1,PASS
+T13,WL-3 Campuran & Batas,ADD batas 8+8,proposed,ADD,8,8,0,0,1,1,PASS
+T14,WL-3 Campuran & Batas,SUB batas 0-1,baseline,SUB,0,1,15,15,0,0,PASS
+T14,WL-3 Campuran & Batas,SUB batas 0-1,proposed,SUB,0,1,15,15,0,0,PASS
+T15,WL-3 Campuran & Batas,AND nilai campuran,baseline,AND,5,3,1,1,0,0,PASS
+T15,WL-3 Campuran & Batas,AND nilai campuran,proposed,AND,5,3,1,1,0,0,PASS
+T16,WL-3 Campuran & Batas,OR nilai campuran,baseline,OR,1,8,9,9,0,0,PASS
+T16,WL-3 Campuran & Batas,OR nilai campuran,proposed,OR,1,8,9,9,0,0,PASS
+T17,WL-3 Campuran & Batas,ADD mendekati maksimum,baseline,ADD,14,2,0,0,1,1,PASS
+T17,WL-3 Campuran & Batas,ADD mendekati maksimum,proposed,ADD,14,2,0,0,1,1,PASS
+T18,WL-3 Campuran & Batas,SUB nilai maksimum dikurangi nol,baseline,SUB,15,0,15,15,1,1,PASS
+T18,WL-3 Campuran & Batas,SUB nilai maksimum dikurangi nol,proposed,SUB,15,0,15,15,1,1,PASS

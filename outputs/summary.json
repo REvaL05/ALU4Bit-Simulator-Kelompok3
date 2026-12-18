@@ -1,0 +1,27 @@
+{
+  "project": "ALU 4-bit - Kelompok 3",
+  "explicit_scenarios_per_architecture": 18,
+  "explicit_test_results": {
+    "baseline": {
+      "passed": 18,
+      "failed": 0
+    },
+    "proposed": {
+      "passed": 18,
+      "failed": 0
+    }
+  },
+  "exhaustive_combinations_per_architecture": 1024,
+  "exhaustive_test_results": {
+    "baseline": {
+      "passed": 1024,
+      "failed": 0
+    },
+    "proposed": {
+      "passed": 1024,
+      "failed": 0
+    }
+  },
+  "first_failures": [],
+  "overall_status": "PASS"
+}
